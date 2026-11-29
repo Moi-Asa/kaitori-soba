@@ -1,0 +1,1 @@
+function e(e,t={}){try{if(typeof window>`u`)return;window.revalueAnalytics?window.revalueAnalytics(e,t):window.umami?.track&&window.umami.track(e,t),window.dispatchEvent(new CustomEvent(`revalue:track`,{detail:{event:e,props:t}}))}catch{}}export{e as t};

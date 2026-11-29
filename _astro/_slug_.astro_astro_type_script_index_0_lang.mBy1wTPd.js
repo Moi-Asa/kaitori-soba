@@ -1,0 +1,1 @@
+import{t as e}from"./analytics.CwrRrESY.js";var t=document.querySelector(`[data-item]`);t&&e(`product_viewed`,{slug:t.dataset.item,from:document.referrer?`link`:`direct`}),document.querySelectorAll(`[data-aff]`).forEach(t=>t.addEventListener(`click`,()=>e(`affiliate_clicked`,{program:t.dataset.aff,from:`item`})));
