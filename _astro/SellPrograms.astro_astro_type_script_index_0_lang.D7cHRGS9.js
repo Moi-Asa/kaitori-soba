@@ -1,0 +1,1 @@
+import{t as e}from"./analytics.CwrRrESY.js";document.querySelectorAll(`[data-aff-from]`).forEach(t=>{t.querySelectorAll(`[data-aff]`).forEach(n=>n.addEventListener(`click`,()=>e(`affiliate_clicked`,{program:n.dataset.aff,from:t.dataset.affFrom})))});
